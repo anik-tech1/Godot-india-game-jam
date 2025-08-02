@@ -1,0 +1,252 @@
+[gd_scene load_steps=23 format=3 uid="uid://potr8w0bcnms"]
+
+[ext_resource type="Script" uid="uid://dbxxkgypno4eu" path="res://animation.gd" id="1_036b0"]
+[ext_resource type="PackedScene" uid="uid://2go8h24o332j" path="res://player.tscn" id="1_n0l67"]
+[ext_resource type="PackedScene" uid="uid://bucibkvcqwe5y" path="res://trainmodel.tscn" id="3_aqk2v"]
+[ext_resource type="PackedScene" uid="uid://dmrjaxufwsebl" path="res://assets/train.tscn" id="3_tlwt5"]
+[ext_resource type="AudioStream" uid="uid://bd5mrkqnhs1i3" path="res://assets/TRNTram_Passing tram (ID 0278)_BSB.wav" id="5_dwbse"]
+[ext_resource type="Script" uid="uid://bcn6xa8ynq7dp" path="res://trainmodel.gd" id="5_pkg7o"]
+[ext_resource type="AudioStream" uid="uid://lx1wkvp0wcwa" path="res://assets/train-1-99265.ogg" id="6_dwbse"]
+[ext_resource type="PackedScene" uid="uid://cixsg84hntdbq" path="res://spawner.tscn" id="8_gbfbk"]
+[ext_resource type="PackedScene" uid="uid://bo1y8ul3ood8e" path="res://bluetrain.tscn" id="9_ioo17"]
+[ext_resource type="Script" uid="uid://bii6axk0pasw8" path="res://bluetrain.gd" id="10_k3n1d"]
+[ext_resource type="AudioStream" uid="uid://b2f0nmj3ypu4o" path="res://assets/train-1-99265.mp3" id="10_wse8f"]
+[ext_resource type="Script" uid="uid://b2e7nu1e8trua" path="res://area_3d.gd" id="11_ic0uy"]
+[ext_resource type="PackedScene" uid="uid://6f3g07xh3aio" path="res://spawner_2.tscn" id="13_2o6r5"]
+
+[sub_resource type="Sky" id="Sky_fj7yv"]
+
+[sub_resource type="Environment" id="Environment_2bx7j"]
+background_mode = 2
+background_color = Color(0.643137, 0.643137, 0.643137, 1)
+sky = SubResource("Sky_fj7yv")
+fog_mode = 1
+fog_light_color = Color(0, 0, 0, 1)
+fog_light_energy = 2.48
+fog_density = 1.0
+
+[sub_resource type="Animation" id="Animation_aqk2v"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-5.60539, -1.02775, 90.0659)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../blockbench_export2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(7.87275, -0.680742, -52.8134)]
+}
+
+[sub_resource type="Animation" id="Animation_tlwt5"]
+resource_name = "go"
+length = 10.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 10),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-5.60539, -1.02775, 90.0659), Vector3(-5.60539, -1.02775, -43.0606)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../blockbench_export2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 10),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(7.87275, -0.680742, -50.2391), Vector3(7.87275, -0.680742, 94.1279)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("AudioStreamPlayer3D:stream")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 10),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("5_dwbse"), ExtResource("5_dwbse")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_036b0"]
+_data = {
+&"RESET": SubResource("Animation_aqk2v"),
+&"go": SubResource("Animation_tlwt5")
+}
+
+[sub_resource type="Animation" id="Animation_ic0uy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(7.87275, -0.680742, -50.2391)]
+}
+
+[sub_resource type="Animation" id="Animation_wse8f"]
+resource_name = "blue trainishere"
+length = 10.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 10),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(7.87275, -0.680742, -50.2391), Vector3(7.87275, -0.680742, 27.8452)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_k3n1d"]
+_data = {
+&"RESET": SubResource("Animation_ic0uy"),
+&"blue trainishere": SubResource("Animation_wse8f")
+}
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wse8f"]
+size = Vector3(5.31885, 3.73682, 5.87158)
+
+[node name="World" type="Node3D"]
+script = ExtResource("1_036b0")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_2bx7j")
+
+[node name="Player" parent="." instance=ExtResource("1_n0l67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.383404, 0, 37.1486)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.49773, 0.371544)
+spot_range = 7.50346
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("3_tlwt5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.33463, -0.999654, -10.1842)
+
+[node name="blockbench_export" parent="." instance=ExtResource("3_aqk2v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.60539, -1.02775, 90.0659)
+script = ExtResource("5_pkg7o")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="blockbench_export"]
+libraries = {
+&"": SubResource("AnimationLibrary_036b0")
+}
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="blockbench_export"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.10761, -1.0463)
+stream = ExtResource("5_dwbse")
+volume_db = 8.889
+autoplay = true
+max_distance = 4096.0
+bus = &"Sfx"
+area_mask = 3
+
+[node name="blockbench_export2" parent="." instance=ExtResource("3_aqk2v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.87275, -0.680742, -52.8134)
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="blockbench_export2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.385419, 1.77332, 25.2198)
+stream = ExtResource("6_dwbse")
+autoplay = true
+
+[node name="enemyhandler" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.50796, 0.606747, 0)
+
+[node name="enemyhandler2" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.50796, 0.606747, 72.859)
+
+[node name="spawner" parent="." instance=ExtResource("8_gbfbk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.50796, 0.606747, 0)
+
+[node name="Node" type="Node" parent="."]
+
+[node name="Timer" type="Timer" parent="Node"]
+wait_time = 120.0
+one_shot = true
+autostart = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Node"]
+
+[node name="Label" type="Label" parent="Node/CanvasLayer"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "Q"
+
+[node name="Timer2" type="Timer" parent="Node"]
+autostart = true
+
+[node name="blockbench_export3" parent="." instance=ExtResource("9_ioo17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.87275, -0.680742, -50.2391)
+script = ExtResource("10_k3n1d")
+
+[node name="AnimationPlayerbluetrain" type="AnimationPlayer" parent="blockbench_export3"]
+libraries = {
+&"": SubResource("AnimationLibrary_k3n1d")
+}
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="blockbench_export3"]
+stream = ExtResource("10_wse8f")
+
+[node name="Area3D2" type="Area3D" parent="blockbench_export3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 23.215)
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("11_ic0uy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="blockbench_export3/Area3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.15942, 1.36841, 0.978271)
+shape = SubResource("BoxShape3D_wse8f")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="blockbench_export3/Area3D2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0627, 0, 0.911261)
+light_color = Color(0.805243, 0.000506528, 0.805237, 1)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="blockbench_export3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.716041, 0.786533, 33.1303)
+
+[node name="spawner2" parent="." instance=ExtResource("13_2o6r5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.50796, 0.606747, 72.859)
+
+[connection signal="animation_finished" from="blockbench_export/AnimationPlayer" to="." method="_on_animation_player_animation_finished"]
+[connection signal="animation_started" from="blockbench_export/AnimationPlayer" to="blockbench_export" method="_on_animation_player_animation_started"]
+[connection signal="timeout" from="Node/Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Node/Timer2" to="." method="_on_timer_2_timeout"]
+[connection signal="animation_finished" from="blockbench_export3/AnimationPlayerbluetrain" to="blockbench_export3" method="_on_animation_playerbluetrain_animation_finished"]
+[connection signal="body_entered" from="blockbench_export3/Area3D2" to="." method="_on_area_3d_2_body_entered"]
+[connection signal="body_entered" from="blockbench_export3/Area3D2" to="blockbench_export3/Area3D2" method="_on_body_entered"]

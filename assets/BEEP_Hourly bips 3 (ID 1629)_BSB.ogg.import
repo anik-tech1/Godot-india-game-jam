@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cwximnqfec3u5"
+path="res://.godot/imported/BEEP_Hourly bips 3 (ID 1629)_BSB.ogg-a5bfc830f06200c6820d4d21de2921cf.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/BEEP_Hourly bips 3 (ID 1629)_BSB.ogg"
+dest_files=["res://.godot/imported/BEEP_Hourly bips 3 (ID 1629)_BSB.ogg-a5bfc830f06200c6820d4d21de2921cf.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,39 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://dhh6fh6ub5mqp"
+path.s3tc="res://.godot/imported/hospital_bed_0.jpg-9a8bb50f7e14fedc5f61249980ca9f99.s3tc.ctex"
+path.etc2="res://.godot/imported/hospital_bed_0.jpg-9a8bb50f7e14fedc5f61249980ca9f99.etc2.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "b852052243df8e4a2bff2f8445dfc801"
+}
+
+[deps]
+
+source_file="res://assets/hospital_bed_0.jpg"
+dest_files=["res://.godot/imported/hospital_bed_0.jpg-9a8bb50f7e14fedc5f61249980ca9f99.s3tc.ctex", "res://.godot/imported/hospital_bed_0.jpg-9a8bb50f7e14fedc5f61249980ca9f99.etc2.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

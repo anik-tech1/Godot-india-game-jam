@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://cvty0kx8dwrla"]
+
+[ext_resource type="PackedScene" uid="uid://5b0les22k80i" path="res://assets/newmaze.glb" id="1_k8n17"]
+
+[node name="newmaze" instance=ExtResource("1_k8n17")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+
+[node name="plane" parent="Node_141" index="11"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.3067, 0, 7.27966)

@@ -1,0 +1,69 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://bmxud4eytdyln"
+path="res://.godot/imported/low_poly_style_subway_station_section.glb-759509ab99d7ad398d690cf809ff8e19.scn"
+
+[deps]
+
+source_file="res://assets/low_poly_style_subway_station_section.glb"
+dest_files=["res://.godot/imported/low_poly_style_subway_station_section.glb-759509ab99d7ad398d690cf809ff8e19.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"nodes": {
+"PATH:Sketchfab_model/ba0ba63d36654beeb76f242bea1afd15_fbx/RootNode/Rails/Rails_Material_001_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/ba0ba63d36654beeb76f242bea1afd15_fbx/RootNode/Rails/Rails_metal_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/ba0ba63d36654beeb76f242bea1afd15_fbx/RootNode/Structure/Structure_concrete_0": {
+"generate/physics": true,
+"physics/shape_type": 0
+},
+"PATH:Sketchfab_model/ba0ba63d36654beeb76f242bea1afd15_fbx/RootNode/Structure/Structure_floor tiles_0": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Sketchfab_model/ba0ba63d36654beeb76f242bea1afd15_fbx/RootNode/Structure/Structure_grey concrete_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/ba0ba63d36654beeb76f242bea1afd15_fbx/RootNode/Structure/Structure_in concrete_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/ba0ba63d36654beeb76f242bea1afd15_fbx/RootNode/Structure/Structure_yellow_0": {
+"generate/physics": true,
+"physics/shape_type": 0
+},
+"PATH:Sketchfab_model/ba0ba63d36654beeb76f242bea1afd15_fbx/RootNode/bench/bench_Plastic_0": {
+"generate/physics": true
+}
+}
+}
+gltf/naming_version=1
+gltf/embedded_image_handling=1

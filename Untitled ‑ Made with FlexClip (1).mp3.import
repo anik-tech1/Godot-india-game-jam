@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://jjo81eao0cud"
+path="res://.godot/imported/Untitled ‑ Made with FlexClip (1).mp3-3226e063a8825e8494569ecf507f14d9.mp3str"
+
+[deps]
+
+source_file="res://Untitled ‑ Made with FlexClip (1).mp3"
+dest_files=["res://.godot/imported/Untitled ‑ Made with FlexClip (1).mp3-3226e063a8825e8494569ecf507f14d9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

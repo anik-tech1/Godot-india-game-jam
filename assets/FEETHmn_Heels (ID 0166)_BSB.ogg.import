@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bu3apio8wr82w"
+path="res://.godot/imported/FEETHmn_Heels (ID 0166)_BSB.ogg-cd132b47bb105a7865d60eb84318ac7e.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/FEETHmn_Heels (ID 0166)_BSB.ogg"
+dest_files=["res://.godot/imported/FEETHmn_Heels (ID 0166)_BSB.ogg-cd132b47bb105a7865d60eb84318ac7e.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

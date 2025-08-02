@@ -1,0 +1,105 @@
+[gd_scene load_steps=15 format=3 uid="uid://cnyveawrcof3p"]
+
+[ext_resource type="PackedScene" uid="uid://cpkajy2vy3ept" path="res://player2.tscn" id="2_3hvph"]
+[ext_resource type="PackedScene" uid="uid://cvty0kx8dwrla" path="res://assets/newmaze.tscn" id="3_8dm54"]
+[ext_resource type="Script" uid="uid://cqwa7k1bcc7ps" path="res://areamaze.gd" id="3_jcpy2"]
+[ext_resource type="PackedScene" uid="uid://bpn6m4fyyymuk" path="res://collectible.tscn" id="4_jcpy2"]
+[ext_resource type="Script" uid="uid://cmowqb5gpq7in" path="res://mesh_instance_3_ddoor.gd" id="5_nfnsu"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8dm54"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8dm54"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_3hvph"]
+material = SubResource("StandardMaterial3D_8dm54")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_8dm54"]
+points = PackedVector3Array(-1, 0, -1, -1, 0, 1, 1, 0, -1, 1, 0, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3hvph"]
+size = Vector3(2.35449, 2.09949, 1.86328)
+
+[sub_resource type="Environment" id="Environment_jcpy2"]
+background_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jcpy2"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_jcpy2"]
+material = SubResource("StandardMaterial3D_jcpy2")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_jcpy2"]
+points = PackedVector3Array(1.01587, 0.015873, 1.01587, -1.01587, -0.015873, -1.01587, -1.01587, 0.015873, -1.01587, 1.01587, -0.015873, -1.01587, -1.01587, -0.015873, 1.01587, -1.01587, 0.015873, 1.01587, 1.01587, 0.015873, -1.01587, 1.01587, -0.015873, 1.01587)
+
+[node name="Node3D" type="Node3D"]
+
+[node name="newmaze" parent="." instance=ExtResource("3_8dm54")]
+
+[node name="Player" parent="." instance=ExtResource("2_3hvph")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.18056, 0, -9.93461)
+
+[node name="play" type="Area3D" parent="Player"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player/play"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.994822, 0.00351477)
+shape = SubResource("CapsuleShape3D_8dm54")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.58021, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.00102096, 1.5, 0, -1.5, 0.00102096, 0, 0, 0, 1.5, 3.82837, 1.09753, -6.11688)
+mesh = SubResource("PlaneMesh_3hvph")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_8dm54")
+
+[node name="Area3D" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.86409, 1.21137, -6.37847)
+script = ExtResource("3_jcpy2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.677246, 0.239685, 0.161133)
+shape = SubResource("BoxShape3D_3hvph")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_jcpy2")
+
+[node name="Root Scene" parent="." instance=ExtResource("4_jcpy2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.9124, 1.17493, -2.90416)
+
+[node name="Root Scene2" parent="." instance=ExtResource("4_jcpy2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.2927, 1.17493, 5.63517)
+
+[node name="Root Scene3" parent="." instance=ExtResource("4_jcpy2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.9161, 1.17493, 4.58244)
+
+[node name="Root Scene4" parent="." instance=ExtResource("4_jcpy2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.9161, 1.17493, -14.1958)
+
+[node name="Root Scene5" parent="." instance=ExtResource("4_jcpy2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.1764, 1.17493, -6.68003)
+
+[node name="MeshInstance3Ddoor" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.00102096, 1.5, 0, -1.5, 0.00102096, 0, 0, 0, 1.5, 7.12608, 1.09753, -6.25776)
+mesh = SubResource("PlaneMesh_jcpy2")
+skeleton = NodePath("../MeshInstance3D")
+script = ExtResource("5_nfnsu")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3Ddoor"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3Ddoor/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_jcpy2")
+
+[connection signal="area_entered" from="Area3D" to="Area3D" method="_on_area_entered"]
+
+[editable path="Player"]
+[editable path="Root Scene"]
+[editable path="Root Scene2"]
+[editable path="Root Scene3"]
+[editable path="Root Scene4"]
+[editable path="Root Scene5"]

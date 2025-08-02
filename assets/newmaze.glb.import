@@ -1,0 +1,178 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://5b0les22k80i"
+path="res://.godot/imported/newmaze.glb-fcf60231ff2b08b771302c77fdb840fe.scn"
+
+[deps]
+
+source_file="res://assets/newmaze.glb"
+dest_files=["res://.godot/imported/newmaze.glb-fcf60231ff2b08b771302c77fdb840fe.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/apply_root_scale=true
+nodes/root_scale=5.0
+nodes/import_as_skeleton_bones=false
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=3
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=false
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"nodes": {
+"PATH:Node_141/Wall/cube_048": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/Wall2/cube_052": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/Wall3/cube_068": {
+"generate/physics": true
+},
+"PATH:Node_141/Wall3/cube_072": {
+"generate/physics": true
+},
+"PATH:Node_141/Wall3/cube_073": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/Wall3/cube_077": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/Wall3/cube_080": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/Wall3/cube_086": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/Wall3/cube_093": {
+"generate/physics": true
+},
+"PATH:Node_141/bone12/bone13/cube_041": {
+"generate/physics": true
+},
+"PATH:Node_141/bone12/bone14/cube_042": {
+"generate/physics": true
+},
+"PATH:Node_141/bone2/bone11/cube_035": {
+"generate/physics": true
+},
+"PATH:Node_141/bone2/bone3/cube_033": {
+"generate/physics": true
+},
+"PATH:Node_141/bone2/bone7/cube_034": {
+"generate/physics": true
+},
+"PATH:Node_141/bone4/bone5/cube_036": {
+"generate/physics": true
+},
+"PATH:Node_141/bone4/bone6/cube_038": {
+"generate/physics": true
+},
+"PATH:Node_141/bone8/bone10/cube_040": {
+"generate/physics": true
+},
+"PATH:Node_141/cube": {
+"generate/physics": true
+},
+"PATH:Node_141/cube_001": {
+"generate/physics": true
+},
+"PATH:Node_141/cube_012": {
+"generate/physics": true
+},
+"PATH:Node_141/cube_013": {
+"generate/physics": true
+},
+"PATH:Node_141/cube_015": {
+"generate/physics": true
+},
+"PATH:Node_141/cube_028": {
+"generate/physics": true
+},
+"PATH:Node_141/cube_029": {
+"generate/physics": true
+},
+"PATH:Node_141/plane": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_001": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_002": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_003": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_004": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_005": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_006": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_007": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_008": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_009": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_010": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_011": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_012": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_014": {
+"generate/physics": true,
+"physics/shape_type": 1
+},
+"PATH:Node_141/plane_022": {
+"generate/physics": true,
+"physics/shape_type": 1
+}
+}
+}
+gltf/naming_version=1
+gltf/embedded_image_handling=1

@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bo1y8ul3ood8e"]
+
+[ext_resource type="PackedScene" uid="uid://bkguxjfm0jwkm" path="res://assets/bluetrain.glb" id="1_8ywrx"]
+
+[node name="blockbench_export" instance=ExtResource("1_8ywrx")]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Node/engine2/tube25" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.300739, 0)

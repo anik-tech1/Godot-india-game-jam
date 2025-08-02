@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3 uid="uid://bucibkvcqwe5y"]
+
+[ext_resource type="PackedScene" uid="uid://qdhvm8d2pbi5" path="res://assets/train.glb" id="1_m22lr"]
+
+[node name="blockbench_export" instance=ExtResource("1_m22lr")]
+
+[node name="tube19" parent="Node/engine" index="3"]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0.59204, 0.769042, -2.33984)
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Node/engine/tube19" index="0"]
+transform = Transform3D(1, 0, 0, 0, 0.0173302, -0.99985, 0, 0.99985, 0.0173302, 0.016908, 0.169205, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Node/engine/tube19" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.321486, 0)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Node/engine/tube20" index="0"]
+transform = Transform3D(1, 0, 0, 0, 0.0173302, -0.99985, 0, 0.99985, 0.0173302, 0, 0.169205, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Node/engine/tube20" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25242, 0)
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Node/engine2/tube23" index="0"]
+transform = Transform3D(1, -1.22758e-16, -1.22464e-16, -1.22758e-16, -0.00239114, -0.999997, 1.22464e-16, 0.999997, -0.00239114, -0.0698047, 0.126171, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Node/engine2/tube23" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.288025, 0)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Node/engine2/tube24" index="0"]
+transform = Transform3D(1, -1.22758e-16, -1.22464e-16, -1.22758e-16, -0.00239114, -0.999997, 1.22464e-16, 0.999997, -0.00239114, 0, 0.128794, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Node/engine2/tube24" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.268805, 0)
